@@ -39,6 +39,7 @@ If `git config --global user.name` or `user.email` is empty, ask for their name 
 1. If `%USERPROFILE%\.claude\kit-source` doesn't exist, clone the kit repository there. If cloning fails, copy this kit folder there instead, and tell them that updates will need their son's help until this is fixed.
 2. Follow `kit\INSTALL.md` from that folder.
 3. Create the folder `%USERPROFILE%\Claude Projects`, where their projects will live. It must not be inside Documents, because OneDrive sync breaks projects.
+4. In `%USERPROFILE%\.claude\settings.json`, set `"model": "opus"` and `"effortLevel": "high"`. Keep every other setting already in the file, and create the file if it doesn't exist. The `opus` alias always points to the newest Opus.
 
 ## 5. Connect GitHub
 
@@ -50,10 +51,12 @@ If the login can't be completed from here, don't push on. Tell them GitHub is th
 
 ## 6. Finish
 
-1. Check that everything works: each tool runs, the kit's skills are in `%USERPROFILE%\.claude\skills`, the rules file is in place, and `gh auth status` shows they're signed in.
+1. Check that everything works: each tool runs, the kit's skills are in `%USERPROFILE%\.claude\skills`, the rules file and settings are in place, and `gh auth status` shows they're signed in.
 2. Tell them what's set up, as a short checklist with a ✅ or ❌ for each item. For any ❌, say in one line what it means and that their son can help.
 3. Give them their first steps:
    - Close this session and start a new one, so the shortcuts load.
    - In the new session, choose the folder `Claude Projects` in their user folder.
    - Set the mode next to the message box to **Auto** if it's offered, otherwise to **Accept edits**.
+   - Check that the model picker shows **Opus** with effort **High**.
+   - Open the file `2-Cheat-Sheet.html` in this kit folder and keep it handy.
    - Type `/start-my-idea` and describe their idea.

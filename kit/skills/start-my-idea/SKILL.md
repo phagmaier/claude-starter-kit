@@ -34,7 +34,11 @@ When the project has pages people will see, build three distinctly different des
 
 1. Write `docs/SPEC.md` with [to-spec](../to-spec/SKILL.md).
 2. Write `docs/TASKS.md` with [to-tasks](../to-tasks/SKILL.md). The first task sets up the app with a `.claude/launch.json` preview configuration, so the desktop app can open it in the preview.
-3. Write `AGENTS.md` as PROJECT-DOCS.md describes, and a `CLAUDE.md` containing `@AGENTS.md`.
+3. Write `AGENTS.md` as PROJECT-DOCS.md describes, and a `CLAUDE.md` containing `@AGENTS.md`. Start `AGENTS.md` with a short "Who you're working with" section, because some sessions, such as cloud sessions, don't load the user's global instructions. Say that the owner is a non-technical business owner who works only in the Claude desktop app, and that agents must:
+   - talk in plain, everyday language and keep messages short and clear
+   - ask about the business and design, never about technical choices
+   - run every command themselves and never ask the owner to use a terminal or edit files
+   - show visible changes in the preview, and confirm before anything that costs money, publishes, or deletes
 
 Then give them the plan in plain words, not the documents themselves: what the first version will do, what's on the "later" list, and the milestones in order, each in one line. Ask if anything is missing or wrong, and update the spec and tasks to match their answer.
 

@@ -41,7 +41,7 @@ These are the commands I know. When one fits what I'm asking for, suggest it.
 - `/show-me` opens my app so I can see it.
 - `/fix-it` fixes something that looks or works wrong.
 - `/publish` puts my site on the internet.
-- `/explain` explains where we are when I'm lost.
+- `/explain` tells me where we are, how far along the project is, and what's next.
 - `/wrap-up` saves everything and tells me how to continue next time.
 - `/update-my-kit` installs the newest version of these shortcuts.
 

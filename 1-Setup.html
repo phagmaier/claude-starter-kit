@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Start Here</title>
+<title>Setup Guide</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -146,6 +146,18 @@ b.ui {
 }
 .faq summary { cursor: pointer; font-weight: 700; }
 .faq details p { margin: 12px 0 0; }
+.step.done { border: 2px solid var(--green); }
+.step.done .num { background: var(--green); }
+.button {
+  display: inline-block;
+  margin: 16px 0 0;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 22px;
+  border-radius: 12px;
+}
 @media (max-width: 600px) {
   body { font-size: 18px; }
   .step { grid-template-columns: 1fr; padding: 22px; }
@@ -157,11 +169,10 @@ b.ui {
 <body>
 <main>
 
-<h1>Building websites with Claude</h1>
-<p class="lead">You describe what you want. Claude plans it, builds it, shows it to you, and saves it. This page walks you through setting up once, then shows what to do every day.</p>
+<h1>Getting set up</h1>
+<p class="lead">You only do this once. After that, you'll use the <b>Cheat Sheet</b> page every day.</p>
 
-<h2>Part 1 · Set up (once)</h2>
-<p class="section-note">About 20 minutes. Your son can do this with you.</p>
+<p class="section-note" style="margin-top:32px">About 20 minutes. Your son can do this with you.</p>
 
 <div class="step">
   <div class="num">1</div>
@@ -207,71 +218,21 @@ b.ui {
       <li>Start a <b>new session</b> in the Code tab so your new shortcuts load.</li>
       <li>Open the folder <b class="ui">Claude Projects</b>. You'll find it in your user folder, next to Documents and Downloads.</li>
       <li>Next to the message box, set the mode to <b class="ui">Auto</b>. If you don't see Auto, choose <b class="ui">Accept edits</b>.</li>
+      <li>Check that the model picker, also next to the message box, says <b class="ui">Opus</b> with effort <b class="ui">High</b>. Setup chooses these for you.</li>
       <li>Type the line below, then describe your idea in your own words.</li>
     </ol>
     <div class="say">/start-my-idea</div>
   </div>
 </div>
 
-<h2>Part 2 · Every day</h2>
-<p class="section-note">Each project goes around this loop until it's done.</p>
-
-<div class="loop">
-  <span class="pill">/start-my-idea</span><span class="arrow">→</span>
-  <span class="pill">/build-next</span><span class="arrow">→</span>
-  <span class="pill">look &amp; react</span><span class="arrow">→</span>
-  <span class="pill">/build-next</span><span class="arrow">→ … →</span>
-  <span class="pill">/publish</span>
-</div>
-
-<div class="step">
-  <div class="num">☀</div>
+<div class="step done">
+  <div class="num">✓</div>
   <div>
-    <h3>Opening a project</h3>
-    <ol>
-      <li>Open the Claude app, then the <b class="ui">Code</b> tab, and start a new session.</li>
-      <li>Open folder → <b class="ui">Claude Projects</b> → your project's folder.</li>
-      <li>Type <code>/build-next</code>. Claude knows where you left off.</li>
-    </ol>
+    <h3>You're set up!</h3>
+    <p>From now on, use the <b>Cheat Sheet</b>. It covers how to open a project, your shortcuts, and what to do when you're stuck.</p>
+    <a class="button" href="2-Cheat-Sheet.html">Open the Cheat Sheet →</a>
+    <div class="tip">Tip: drag the Cheat Sheet's browser tab onto your bookmarks bar so it's always one click away.</div>
   </div>
-</div>
-
-<h2>Your shortcuts</h2>
-<p class="section-note">Type <b>/</b> in the message box to see them all. You can also just ask in normal words.</p>
-
-<div class="shortcuts">
-  <div class="sc main"><code>/start-my-idea</code><span>You have a new idea. Claude asks you questions, shows you design choices, and makes a plan.</span></div>
-  <div class="sc main"><code>/build-next</code><span>Builds the next piece of the plan. Add a request to change something, like <i>"/build-next make the menu bigger"</i>.</span></div>
-  <div class="sc"><code>/show-me</code><span>Opens your site so you can click around it.</span></div>
-  <div class="sc"><code>/fix-it</code><span>Something looks or works wrong. Describe what you see, or paste a screenshot.</span></div>
-  <div class="sc"><code>/publish</code><span>Puts your site on the internet and gives you the link.</span></div>
-  <div class="sc"><code>/explain</code><span>You're lost. Claude explains where things stand, simply.</span></div>
-  <div class="sc"><code>/wrap-up</code><span>You're done for now. Claude saves everything and tells you how to continue.</span></div>
-  <div class="sc"><code>/update-my-kit</code><span>Gets the newest version of these shortcuts.</span></div>
-</div>
-
-<h2>Good to know</h2>
-<div class="faq">
-  <details open>
-    <summary>Is my work saved if I close the app?</summary>
-    <p>Yes. Claude saves after every finished piece, and keeps a backup on GitHub. Before you stop, <code>/wrap-up</code> also saves notes so the next session knows exactly where to continue.</p>
-  </details>
-  <details>
-    <summary>When should I start a new session?</summary>
-    <p>Start one each time you sit down, and whenever a conversation gets very long or Claude seems confused. Run <code>/wrap-up</code> first. Starting fresh is normal and loses nothing, because the plan lives in your project folder, not in the chat.</p>
-  </details>
-  <details>
-    <summary>Claude is asking permission to do something. What do I do?</summary>
-    <p>If it's about your project, like creating files or running its tools, it's safe to allow. Claude will always stop and explain first before anything that costs money, publishes publicly, or deletes things. If you're unsure, ask: <i>"Is that safe? What does it do?"</i></p>
-  </details>
-  <details>
-    <summary>What's the difference between Local and Cloud?</summary>
-    <p><b>Local</b> means Claude works on your computer, and it's what you'll use. <b>Cloud</b> runs on Anthropic's computers and keeps going even when your laptop is closed. You don't need it for now.</p>
-  </details>
-  <details>
-    <summary>Something went wrong and I don't know what</summary>
-    <p>Tell Claude what you see, in your own words, or type <code>/fix-it</code>. If you're stuck, take a screenshot and send it to your son.</p>
-  </details>
 </div>
 
 </main>
