@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start Here</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #fbf6ee;
+  --card: #ffffff;
+  --ink: #2b2620;
+  --soft: #6b6258;
+  --line: #e8dfd2;
+  --accent: #c2572b;
+  --accent-soft: #fbe6da;
+  --green: #2f6b4f;
+  --green-soft: #e1efe7;
+  --code-bg: #2b2620;
+  --code-ink: #fbf6ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1d1a17;
+    --card: #27231f;
+    --ink: #f1ebe2;
+    --soft: #b3a99c;
+    --line: #3a342e;
+    --accent: #e8825a;
+    --accent-soft: #3d2a20;
+    --green: #7cc3a0;
+    --green-soft: #22332a;
+    --code-bg: #0f0d0b;
+    --code-ink: #f1ebe2;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Atkinson Hyperlegible", system-ui, sans-serif;
+  font-size: 20px;
+  line-height: 1.6;
+}
+main { max-width: 820px; margin: 0 auto; padding: 48px 16px 96px; }
+h1, h2, h3 { font-family: "Fraunces", Georgia, serif; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); }
+h2 { font-size: 2rem; margin: 72px 0 8px; }
+h3 { font-size: 1.4rem; }
+.lead { font-size: 1.25rem; color: var(--soft); margin: 16px 0 0; }
+.section-note { color: var(--soft); margin: 0 0 24px; }
+.step {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 28px;
+  margin: 20px 0;
+}
+.num {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-family: "Fraunces", serif;
+  font-size: 2rem; font-weight: 700;
+  display: grid; place-items: center;
+}
+.step p { margin: 10px 0 0; }
+.step ol, .step ul { margin: 10px 0 0; padding-left: 1.2em; }
+.step li { margin: 6px 0; }
+.say {
+  display: inline-block;
+  background: var(--code-bg);
+  color: var(--code-ink);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 1.1rem;
+  padding: 10px 18px;
+  border-radius: 12px;
+  margin: 12px 0 0;
+}
+.tip {
+  background: var(--green-soft);
+  border-left: 6px solid var(--green);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 16px 0 0;
+}
+.warn {
+  background: var(--accent-soft);
+  border-left: 6px solid var(--accent);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 16px 0 0;
+}
+b.ui {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1px 8px;
+  white-space: nowrap;
+}
+.shortcuts { display: grid; gap: 14px; }
+.sc {
+  display: grid;
+  grid-template-columns: minmax(180px, 220px) 1fr;
+  gap: 16px;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 22px;
+}
+.sc code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.sc.main { border: 2px solid var(--accent); }
+.loop {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 10px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 28px 16px;
+  font-weight: 700;
+}
+.loop span.pill {
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 10px 18px;
+}
+.loop span.arrow { color: var(--soft); font-size: 1.4rem; }
+.faq details {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin: 12px 0;
+}
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details p { margin: 12px 0 0; }
+@media (max-width: 600px) {
+  body { font-size: 18px; }
+  .step { grid-template-columns: 1fr; padding: 22px; }
+  .num { width: 52px; height: 52px; font-size: 1.6rem; }
+  .sc { grid-template-columns: 1fr; gap: 4px; }
+}
+</style>
+</head>
+<body>
+<main>
+
+<h1>Building websites with Claude</h1>
+<p class="lead">You describe what you want. Claude plans it, builds it, shows it to you, and saves it. This page walks you through setting up once, then shows what to do every day.</p>
+
+<h2>Part 1 · Set up (once)</h2>
+<p class="section-note">About 20 minutes. Your son can do this with you.</p>
+
+<div class="step">
+  <div class="num">1</div>
+  <div>
+    <h3>Install the Claude app</h3>
+    <ol>
+      <li>Go to <b>claude.ai/download</b> and download the Windows app.</li>
+      <li>Open the file you downloaded and follow the installer.</li>
+      <li>Open Claude and sign in with your usual account.</li>
+    </ol>
+    <div class="tip">This is the same Claude you use on the website, plus a <b>Code</b> tab that can build things on your computer.</div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="num">2</div>
+  <div>
+    <h3>Open this kit in the Code tab</h3>
+    <ol>
+      <li>Click the <b class="ui">Code</b> tab at the top of the Claude app.</li>
+      <li>Next to the message box, make sure <b class="ui">Local</b> is selected. That means "work on my computer."</li>
+      <li>Click the folder button, choose <b class="ui">Open folder…</b>, and pick the folder this page is in.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="step">
+  <div class="num">3</div>
+  <div>
+    <h3>Ask Claude to set you up</h3>
+    <p>Type this and press Enter:</p>
+    <div class="say">Set me up</div>
+    <p>Claude installs a few free tools, adds your shortcuts, and connects GitHub, a free service that keeps a backup of your projects. Claude tells you whenever you need to click something.</p>
+    <div class="warn">Windows may ask <i>"Do you want to allow this app to make changes?"</i> Click <b>Yes</b>. That's Claude installing the tools.</div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="num">4</div>
+  <div>
+    <h3>Start fresh and begin your first idea</h3>
+    <ol>
+      <li>Start a <b>new session</b> in the Code tab so your new shortcuts load.</li>
+      <li>Open the folder <b class="ui">Claude Projects</b>. You'll find it in your user folder, next to Documents and Downloads.</li>
+      <li>Next to the message box, set the mode to <b class="ui">Auto</b>. If you don't see Auto, choose <b class="ui">Accept edits</b>.</li>
+      <li>Type the line below, then describe your idea in your own words.</li>
+    </ol>
+    <div class="say">/start-my-idea</div>
+  </div>
+</div>
+
+<h2>Part 2 · Every day</h2>
+<p class="section-note">Each project goes around this loop until it's done.</p>
+
+<div class="loop">
+  <span class="pill">/start-my-idea</span><span class="arrow">→</span>
+  <span class="pill">/build-next</span><span class="arrow">→</span>
+  <span class="pill">look &amp; react</span><span class="arrow">→</span>
+  <span class="pill">/build-next</span><span class="arrow">→ … →</span>
+  <span class="pill">/publish</span>
+</div>
+
+<div class="step">
+  <div class="num">☀</div>
+  <div>
+    <h3>Opening a project</h3>
+    <ol>
+      <li>Open the Claude app, then the <b class="ui">Code</b> tab, and start a new session.</li>
+      <li>Open folder → <b class="ui">Claude Projects</b> → your project's folder.</li>
+      <li>Type <code>/build-next</code>. Claude knows where you left off.</li>
+    </ol>
+  </div>
+</div>
+
+<h2>Your shortcuts</h2>
+<p class="section-note">Type <b>/</b> in the message box to see them all. You can also just ask in normal words.</p>
+
+<div class="shortcuts">
+  <div class="sc main"><code>/start-my-idea</code><span>You have a new idea. Claude asks you questions, shows you design choices, and makes a plan.</span></div>
+  <div class="sc main"><code>/build-next</code><span>Builds the next piece of the plan. Add a request to change something, like <i>"/build-next make the menu bigger"</i>.</span></div>
+  <div class="sc"><code>/show-me</code><span>Opens your site so you can click around it.</span></div>
+  <div class="sc"><code>/fix-it</code><span>Something looks or works wrong. Describe what you see, or paste a screenshot.</span></div>
+  <div class="sc"><code>/publish</code><span>Puts your site on the internet and gives you the link.</span></div>
+  <div class="sc"><code>/explain</code><span>You're lost. Claude explains where things stand, simply.</span></div>
+  <div class="sc"><code>/wrap-up</code><span>You're done for now. Claude saves everything and tells you how to continue.</span></div>
+  <div class="sc"><code>/update-my-kit</code><span>Gets the newest version of these shortcuts.</span></div>
+</div>
+
+<h2>Good to know</h2>
+<div class="faq">
+  <details open>
+    <summary>Is my work saved if I close the app?</summary>
+    <p>Yes. Claude saves after every finished piece, and keeps a backup on GitHub. Before you stop, <code>/wrap-up</code> also saves notes so the next session knows exactly where to continue.</p>
+  </details>
+  <details>
+    <summary>When should I start a new session?</summary>
+    <p>Start one each time you sit down, and whenever a conversation gets very long or Claude seems confused. Run <code>/wrap-up</code> first. Starting fresh is normal and loses nothing, because the plan lives in your project folder, not in the chat.</p>
+  </details>
+  <details>
+    <summary>Claude is asking permission to do something. What do I do?</summary>
+    <p>If it's about your project, like creating files or running its tools, it's safe to allow. Claude will always stop and explain first before anything that costs money, publishes publicly, or deletes things. If you're unsure, ask: <i>"Is that safe? What does it do?"</i></p>
+  </details>
+  <details>
+    <summary>What's the difference between Local and Cloud?</summary>
+    <p><b>Local</b> means Claude works on your computer, and it's what you'll use. <b>Cloud</b> runs on Anthropic's computers and keeps going even when your laptop is closed. You don't need it for now.</p>
+  </details>
+  <details>
+    <summary>Something went wrong and I don't know what</summary>
+    <p>Tell Claude what you see, in your own words, or type <code>/fix-it</code>. If you're stuck, take a screenshot and send it to your son.</p>
+  </details>
+</div>
+
+</main>
+</body>
+</html>
