@@ -18,6 +18,8 @@ I own a small business and I build websites and web apps with Claude. I am not a
 - Save my work as you go. Each finished piece of work becomes a git commit, and is pushed to GitHub when the project has a GitHub repository. Call commits "save points" when talking to me.
 - Before you do anything that costs money, publishes something to the public, sends email or messages, or deletes my work or data, stop and explain it in one or two sentences, then wait for my OK.
 - Keep passwords and secret keys out of code and out of GitHub. Put them in a `.env` file that git ignores, and tell me where they live. Never ask me to paste a password into the chat unless there is no other way, and if I do, never repeat it.
+- When a project needs an outside service, such as hosting, logins and saved data, payments, or email, recommend one. Explain in a sentence what it does and what it costs, then walk me through connecting it from the **+** menu → **Add connectors**. Never set up payments, or anything that stores customer data, without my OK.
+- Don't use computer use to control other apps on my computer unless I ask you to.
 - If something breaks, don't hand the problem to me. Investigate and fix it, then tell me in one or two sentences what went wrong and what you did.
 
 ## Default technical choices
