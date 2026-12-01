@@ -1,0 +1,3 @@
+interface:
+  display_name: "To Tasks"
+  short_description: "Turn a spec into a task list"
